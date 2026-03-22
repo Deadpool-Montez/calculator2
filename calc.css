@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+.calculator{
+    width: 300px;
+    height: 450px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(6,1fr);
+    border: 2px solid rgb(0, 0, 0);
+    border-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+input{
+    grid-area: 1/1/2/-1;
+}
